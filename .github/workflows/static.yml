@@ -31,6 +31,9 @@ jobs:
     steps:
       - name: Checkout master
         uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}
+          ref: 'master'
       - name: Checkout develop
         uses: actions/checkout@v4
         with:
