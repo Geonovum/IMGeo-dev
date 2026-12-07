@@ -4,7 +4,7 @@ name: Deploy static content to Pages
 on:
   # Runs on pushes targeting the default branch
   push:
-    branches: ["master", "develop"]
+    branches: ["master", "master-develop"]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -34,11 +34,11 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: 'master'
-      - name: Checkout develop
+      - name: Checkout master-develop
         uses: actions/checkout@v4
         with:
           repository: ${{ github.repository }}
-          ref: 'develop'
+          ref: 'master-develop'
           path: 'develop'
       - name: Setup Pages
         uses: actions/configure-pages@v5
