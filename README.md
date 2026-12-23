@@ -19,3 +19,14 @@ De **IMGeo-dev** repository is tbv issues bij de **IMGeo** repository.
 - implementatieplan **alleen** in IMGeo-dev
 - objectenhandboek **alleen** in IMGeo-dev
 - wijzigingsvoorstel **alleen** in IMGeo-dev
+
+### Werkversie links 
+
+- https://geonovum.github.io/IMGeo-dev/
+- https://geonovum.github.io/IMGeo-dev/catalogus/
+- https://geonovum.github.io/IMGeo-dev/implementatieplan/
+- https://geonovum.github.io/IMGeo-dev/issues/
+- https://geonovum.github.io/IMGeo-dev/objectenhandboek/
+- https://geonovum.github.io/IMGeo-dev/overig/
+- https://geonovum.github.io/IMGeo-dev/release%20notes/
+- https://geonovum.github.io/IMGeo-dev/wijzigingsvoorstel/
