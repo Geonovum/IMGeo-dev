@@ -23,10 +23,10 @@ De **IMGeo-dev** repository is tbv issues bij de **IMGeo** repository.
 ### Werkversie links 
 
 - https://geonovum.github.io/IMGeo-dev/
-- https://geonovum.github.io/IMGeo-dev/catalogus/
+- https://geonovum.github.io/IMGeo-dev/catalogus/bgt/
+- https://geonovum.github.io/IMGeo-dev/catalogus/imgeo/
+- https://geonovum.github.io/IMGeo-dev/data/IMGeo-dev-cat.respec.html
 - https://geonovum.github.io/IMGeo-dev/implementatieplan/
-- https://geonovum.github.io/IMGeo-dev/issues/
 - https://geonovum.github.io/IMGeo-dev/objectenhandboek/
-- https://geonovum.github.io/IMGeo-dev/overig/
-- https://geonovum.github.io/IMGeo-dev/release%20notes/
+- https://geonovum.github.io/IMGeo-dev/release%20notes/2.2/
 - https://geonovum.github.io/IMGeo-dev/wijzigingsvoorstel/
